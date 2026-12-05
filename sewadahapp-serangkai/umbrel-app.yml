@@ -1,0 +1,26 @@
+manifestVersion: 1
+id: sewadahapp-serangkai
+name: Serangkai
+tagline: A home for the work your agents make
+icon: https://raw.githubusercontent.com/sewadahapp/serangkai/master/public/icon-192.png
+category: ai
+version: "0.9.0"
+port: 3000
+description: >-
+  Serangkai is a self-hosted workspace where you and your AI agents publish reports, dashboards, diagrams, charts, and small HTML apps. Agents write into the workspace over MCP with scoped, revocable permissions. Every piece of work gets its own page, nested folder, version history, and optional private or unlisted share link. Everything is private by default and stays on your Umbrel.
+developer: sewadahapp
+website: https://sewadahapp.github.io/serangkai/
+repo: https://github.com/sewadahapp/serangkai
+support: https://github.com/sewadahapp/serangkai/issues
+gallery:
+  - https://ph-files.imgix.net/6f850dac-d042-4d8d-be1c-640f3b1b4e32.png?auto=format&w=1270
+  - https://ph-files.imgix.net/6db6b462-16a6-41ee-9707-9ef447a096a2.png?auto=format&w=1270
+  - https://ph-files.imgix.net/d8bed94e-11fa-4cbb-b1c4-adc0402fb60a.png?auto=format&w=1270
+releaseNotes: >-
+  v0.9.0 adds an HTML canvas view for larger interactive artifacts, with theme-aware rendering. See https://github.com/sewadahapp/serangkai/releases/tag/v0.9.0
+dependencies: []
+path: ""
+defaultUsername: "admin"
+defaultPassword: ""
+deterministicPassword: true
+submitter: Wicaksana Pratama

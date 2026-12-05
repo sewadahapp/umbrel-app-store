@@ -1,0 +1,29 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: sewadahapp-serangkai_server_1
+      APP_PORT: 3000
+      PROXY_AUTH_ADD: 'false'
+
+  server:
+    image: ghcr.io/sewadahapp/serangkai:0.9.0@sha256:c2e7cefdcdb027a46ec96fc9b64f31b756abc6bf260a4bec38c89918c2b6376a
+    user: "1000:1000"
+    init: true
+    restart: on-failure
+    environment:
+      ADMIN_USERNAME: admin
+      ADMIN_PASSWORD: ${APP_SEED}
+      JWT_SECRET: ${APP_SEED}jwt
+      SHARE_SECRET: ${APP_SEED}share
+      PUBLIC_BASE_URL: http://${APP_DOMAIN}:3000
+      STORAGE_PATH: /data/storage
+      DATABASE_PATH: /data/serangkai.db
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    deploy:
+      resources:
+        reservations:
+          memory: 256M
+          cpus: '0.25'
